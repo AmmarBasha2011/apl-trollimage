@@ -3,7 +3,7 @@
  "package": "trollimage",
  "version": "1.0.0",
  "title": "مكتبة trollimage للغة APL",
- "description": "مكتبة trollimage للغة APL. كلمات عربية للغة APL تلف حزمة trollimage.",
+ "description": "معالجة صور الأقمار الصناعية بأسماء عربية: الطبقات والألوان.",
  "entry": "trollimage_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
